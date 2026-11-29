@@ -1,0 +1,245 @@
+{
+    "Number": 1,
+    "Name": "Подвал",
+    "Width": 5760,
+    "Height": 1000,
+    "Spawn": {
+        "X": 100,
+        "Y": 500
+    },
+    "Exit": {
+        "X": 5500,
+        "Y": 600
+    },
+    "Platforms": [
+        {
+            "X": 0,
+            "Y": 680,
+            "Width": 5760,
+            "Height": 40
+        },
+        {
+            "X": 300,
+            "Y": 560,
+            "Width": 160,
+            "Height": 24
+        },
+        {
+            "X": 560,
+            "Y": 480,
+            "Width": 160,
+            "Height": 24
+        },
+        {
+            "X": 820,
+            "Y": 400,
+            "Width": 160,
+            "Height": 24
+        },
+        {
+            "X": 1100,
+            "Y": 520,
+            "Width": 200,
+            "Height": 24
+        },
+        {
+            "X": 1400,
+            "Y": 440,
+            "Width": 160,
+            "Height": 24
+        },
+        {
+            "X": 1700,
+            "Y": 560,
+            "Width": 200,
+            "Height": 24
+        },
+        {
+            "X": 2000,
+            "Y": 480,
+            "Width": 160,
+            "Height": 24
+        },
+        {
+            "X": 2300,
+            "Y": 380,
+            "Width": 200,
+            "Height": 24
+        },
+        {
+            "X": 2600,
+            "Y": 500,
+            "Width": 160,
+            "Height": 24
+        },
+        {
+            "X": 2900,
+            "Y": 580,
+            "Width": 200,
+            "Height": 24
+        },
+        {
+            "X": 3200,
+            "Y": 460,
+            "Width": 160,
+            "Height": 24
+        },
+        {
+            "X": 3500,
+            "Y": 540,
+            "Width": 200,
+            "Height": 24
+        },
+        {
+            "X": 3800,
+            "Y": 420,
+            "Width": 160,
+            "Height": 24
+        },
+        {
+            "X": 4100,
+            "Y": 500,
+            "Width": 200,
+            "Height": 24
+        },
+        {
+            "X": 4400,
+            "Y": 580,
+            "Width": 160,
+            "Height": 24
+        },
+        {
+            "X": 4700,
+            "Y": 460,
+            "Width": 200,
+            "Height": 24
+        },
+        {
+            "X": 5000,
+            "Y": 540,
+            "Width": 160,
+            "Height": 24
+        },
+        {
+            "X": 5300,
+            "Y": 620,
+            "Width": 200,
+            "Height": 24
+        }
+    ],
+    "Enemies": [
+        {
+            "Type": "Patrol",
+            "X": 600,
+            "Y": 648,
+            "PatrolRange": 200,
+            "Speed": 80
+        },
+        {
+            "Type": "Flying",
+            "X": 1200,
+            "Y": 300,
+            "PatrolRange": 100,
+            "Speed": 2
+        },
+        {
+            "Type": "Chaser",
+            "X": 2500,
+            "Y": 640,
+            "PatrolRange": 400,
+            "Speed": 120
+        },
+        {
+            "Type": "Patrol",
+            "X": 4200,
+            "Y": 648,
+            "PatrolRange": 200,
+            "Speed": 110
+        }
+    ],
+    "Bonuses": [
+        {
+            "Type": "Health",
+            "X": 350,
+            "Y": 536
+        },
+        {
+            "Type": "Ink",
+            "X": 1150,
+            "Y": 496
+        },
+        {
+            "Type": "Page",
+            "X": 1750,
+            "Y": 536
+        },
+        {
+            "Type": "Page",
+            "X": 2950,
+            "Y": 556
+        },
+        {
+            "Type": "Coffee",
+            "X": 4450,
+            "Y": 556
+        },
+        {
+            "Type": "Page",
+            "X": 3550,
+            "Y": 516
+        },
+        {
+            "Type": "Energy",
+            "X": 2400,
+            "Y": 356
+        },
+        {
+            "Type": "Shield",
+            "X": 5050,
+            "Y": 516
+        },
+        {
+            "Type": "Health",
+            "X": 5350,
+            "Y": 596
+        }
+    ],
+    "Traps": [
+        {
+            "Type": "Spike",
+            "X": 1000,
+            "Y": 660,
+            "Width": 60,
+            "Height": 20
+        },
+        {
+            "Type": "Saw",
+            "X": 1800,
+            "Y": 640,
+            "StartX": 1700,
+            "EndX": 2000,
+            "Speed": 100
+        },
+        {
+            "Type": "FallingTile",
+            "X": 2500,
+            "Y": 660,
+            "Width": 60,
+            "Height": 20
+        },
+        {
+            "Type": "Steam",
+            "X": 3200,
+            "Y": 620,
+            "Width": 30,
+            "Height": 60
+        },
+        {
+            "Type": "Spike",
+            "X": 3700,
+            "Y": 660,
+            "Width": 60,
+            "Height": 20
+        }
+    ]
+}

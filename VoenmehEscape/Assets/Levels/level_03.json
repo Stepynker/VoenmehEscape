@@ -1,0 +1,336 @@
+{
+    "Number": 3,
+    "Name": "Крыша",
+    "Width": 7200,
+    "Height": 1000,
+    "Spawn": {
+        "X": 100,
+        "Y": 500
+    },
+    "Exit": {
+        "X": 6900,
+        "Y": 560
+    },
+    "Platforms": [
+        {
+            "X": 0,
+            "Y": 680,
+            "Width": 800,
+            "Height": 40
+        },
+        {
+            "X": 940,
+            "Y": 680,
+            "Width": 800,
+            "Height": 40
+        },
+        {
+            "X": 1880,
+            "Y": 680,
+            "Width": 800,
+            "Height": 40
+        },
+        {
+            "X": 2820,
+            "Y": 680,
+            "Width": 800,
+            "Height": 40
+        },
+        {
+            "X": 3760,
+            "Y": 680,
+            "Width": 800,
+            "Height": 40
+        },
+        {
+            "X": 4700,
+            "Y": 680,
+            "Width": 800,
+            "Height": 40
+        },
+        {
+            "X": 5640,
+            "Y": 680,
+            "Width": 1560,
+            "Height": 40
+        },
+
+        {
+            "X": 300,
+            "Y": 580,
+            "Width": 140,
+            "Height": 24
+        },
+        {
+            "X": 620,
+            "Y": 520,
+            "Width": 140,
+            "Height": 24
+        },
+        {
+            "X": 980,
+            "Y": 580,
+            "Width": 140,
+            "Height": 24
+        },
+        {
+            "X": 1300,
+            "Y": 520,
+            "Width": 140,
+            "Height": 24
+        },
+        {
+            "X": 1650,
+            "Y": 580,
+            "Width": 140,
+            "Height": 24
+        },
+        {
+            "X": 1980,
+            "Y": 520,
+            "Width": 140,
+            "Height": 24
+        },
+        {
+            "X": 2350,
+            "Y": 580,
+            "Width": 140,
+            "Height": 24
+        },
+        {
+            "X": 2700,
+            "Y": 520,
+            "Width": 140,
+            "Height": 24
+        },
+        {
+            "X": 3050,
+            "Y": 580,
+            "Width": 140,
+            "Height": 24
+        },
+        {
+            "X": 3400,
+            "Y": 520,
+            "Width": 140,
+            "Height": 24
+        },
+        {
+            "X": 3780,
+            "Y": 580,
+            "Width": 140,
+            "Height": 24
+        },
+        {
+            "X": 4120,
+            "Y": 520,
+            "Width": 140,
+            "Height": 24
+        },
+        {
+            "X": 4500,
+            "Y": 580,
+            "Width": 140,
+            "Height": 24
+        },
+        {
+            "X": 4850,
+            "Y": 520,
+            "Width": 140,
+            "Height": 24
+        },
+        {
+            "X": 5200,
+            "Y": 580,
+            "Width": 140,
+            "Height": 24
+        },
+        {
+            "X": 5550,
+            "Y": 520,
+            "Width": 140,
+            "Height": 24
+        },
+        {
+            "X": 5900,
+            "Y": 580,
+            "Width": 140,
+            "Height": 24
+        },
+        {
+            "X": 6250,
+            "Y": 520,
+            "Width": 140,
+            "Height": 24
+        },
+        {
+            "X": 6600,
+            "Y": 580,
+            "Width": 200,
+            "Height": 24
+        }
+    ],
+    "Enemies": [
+        {
+            "Type": "Flying",
+            "X": 500,
+            "Y": 250,
+            "PatrolRange": 150,
+            "Speed": 2.5
+        },
+        {
+            "Type": "Chaser",
+            "X": 1200,
+            "Y": 640,
+            "PatrolRange": 500,
+            "Speed": 150
+        },
+        {
+            "Type": "Flying",
+            "X": 1800,
+            "Y": 280,
+            "PatrolRange": 160,
+            "Speed": 3
+        },
+        {
+            "Type": "Patrol",
+            "X": 2400,
+            "Y": 648,
+            "PatrolRange": 250,
+            "Speed": 120
+        },
+        {
+            "Type": "Chaser",
+            "X": 3200,
+            "Y": 640,
+            "PatrolRange": 550,
+            "Speed": 160
+        },
+        {
+            "Type": "Flying",
+            "X": 3800,
+            "Y": 260,
+            "PatrolRange": 170,
+            "Speed": 3
+        },
+        {
+            "Type": "Patrol",
+            "X": 4500,
+            "Y": 648,
+            "PatrolRange": 250,
+            "Speed": 130
+        },
+        {
+            "Type": "Chaser",
+            "X": 5200,
+            "Y": 640,
+            "PatrolRange": 600,
+            "Speed": 170
+        },
+        {
+            "Type": "Flying",
+            "X": 5800,
+            "Y": 280,
+            "PatrolRange": 180,
+            "Speed": 3.5
+        },
+        {
+            "Type": "Patrol",
+            "X": 6400,
+            "Y": 648,
+            "PatrolRange": 250,
+            "Speed": 140
+        }
+    ],
+    "Bonuses": [
+        {
+            "Type": "Health",
+            "X": 350,
+            "Y": 536
+        },
+        {
+            "Type": "Energy",
+            "X": 750,
+            "Y": 476
+        },
+        {
+            "Type": "Page",
+            "X": 1550,
+            "Y": 536
+        },
+        {
+            "Type": "Coffee",
+            "X": 2350,
+            "Y": 476
+        },
+        {
+            "Type": "Shield",
+            "X": 3150,
+            "Y": 536
+        },
+        {
+            "Type": "Page",
+            "X": 3950,
+            "Y": 476
+        },
+        {
+            "Type": "Ink",
+            "X": 4750,
+            "Y": 536
+        },
+        {
+            "Type": "Page",
+            "X": 5550,
+            "Y": 476
+        },
+        {
+            "Type": "Health",
+            "X": 6350,
+            "Y": 536
+        }
+    ],
+    "Traps": [
+        {
+            "Type": "Spike",
+            "X": 900,
+            "Y": 660,
+            "Width": 80,
+            "Height": 20
+        },
+        {
+            "Type": "Spike",
+            "X": 1900,
+            "Y": 660,
+            "Width": 80,
+            "Height": 20
+        },
+        {
+            "Type": "Spike",
+            "X": 2900,
+            "Y": 660,
+            "Width": 80,
+            "Height": 20
+        },
+        {
+            "Type": "Spike",
+            "X": 3900,
+            "Y": 660,
+            "Width": 80,
+            "Height": 20
+        },
+        {
+            "Type": "Spike",
+            "X": 4900,
+            "Y": 660,
+            "Width": 80,
+            "Height": 20
+        },
+        {
+            "Type": "Spike",
+            "X": 5900,
+            "Y": 660,
+            "Width": 80,
+            "Height": 20
+        }
+    ]
+}

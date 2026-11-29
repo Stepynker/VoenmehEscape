@@ -1,0 +1,256 @@
+{
+    "Number": 2,
+    "Name": "Этажи",
+    "Width": 6400,
+    "Height": 1000,
+    "Spawn": {
+        "X": 100,
+        "Y": 500
+    },
+    "Exit": {
+        "X": 6100,
+        "Y": 600
+    },
+    "Platforms": [
+        {
+            "X": 0,
+            "Y": 680,
+            "Width": 6400,
+            "Height": 40
+        },
+        {
+            "X": 300,
+            "Y": 560,
+            "Width": 160,
+            "Height": 24
+        },
+        {
+            "X": 600,
+            "Y": 460,
+            "Width": 160,
+            "Height": 24
+        },
+        {
+            "X": 900,
+            "Y": 360,
+            "Width": 160,
+            "Height": 24
+        },
+        {
+            "X": 1200,
+            "Y": 500,
+            "Width": 200,
+            "Height": 24
+        },
+        {
+            "X": 1550,
+            "Y": 400,
+            "Width": 160,
+            "Height": 24
+        },
+        {
+            "X": 1900,
+            "Y": 540,
+            "Width": 200,
+            "Height": 24
+        },
+        {
+            "X": 2250,
+            "Y": 420,
+            "Width": 160,
+            "Height": 24
+        },
+        {
+            "X": 2600,
+            "Y": 520,
+            "Width": 200,
+            "Height": 24
+        },
+        {
+            "X": 2950,
+            "Y": 380,
+            "Width": 160,
+            "Height": 24
+        },
+        {
+            "X": 3300,
+            "Y": 500,
+            "Width": 200,
+            "Height": 24
+        },
+        {
+            "X": 3650,
+            "Y": 420,
+            "Width": 160,
+            "Height": 24
+        },
+        {
+            "X": 4000,
+            "Y": 540,
+            "Width": 200,
+            "Height": 24
+        },
+        {
+            "X": 4350,
+            "Y": 400,
+            "Width": 160,
+            "Height": 24
+        },
+        {
+            "X": 4700,
+            "Y": 500,
+            "Width": 200,
+            "Height": 24
+        },
+        {
+            "X": 5050,
+            "Y": 420,
+            "Width": 160,
+            "Height": 24
+        },
+        {
+            "X": 5400,
+            "Y": 540,
+            "Width": 200,
+            "Height": 24
+        },
+        {
+            "X": 5750,
+            "Y": 460,
+            "Width": 160,
+            "Height": 24
+        },
+        {
+            "X": 6000,
+            "Y": 560,
+            "Width": 200,
+            "Height": 24
+        }
+    ],
+    "Enemies": [
+        {
+            "Type": "Patrol",
+            "X": 700,
+            "Y": 648,
+            "PatrolRange": 200,
+            "Speed": 90
+        },
+        {
+            "Type": "Flying",
+            "X": 1300,
+            "Y": 250,
+            "PatrolRange": 120,
+            "Speed": 2
+        },
+        {
+            "Type": "Chaser",
+            "X": 2700,
+            "Y": 640,
+            "PatrolRange": 450,
+            "Speed": 130
+        },
+        {
+            "Type": "Flying",
+            "X": 3400,
+            "Y": 280,
+            "PatrolRange": 140,
+            "Speed": 2.5
+        },
+        {
+            "Type": "Patrol",
+            "X": 4100,
+            "Y": 648,
+            "PatrolRange": 250,
+            "Speed": 110
+        },
+        {
+            "Type": "Chaser",
+            "X": 5200,
+            "Y": 640,
+            "PatrolRange": 500,
+            "Speed": 140
+        }
+    ],
+    "Bonuses": [
+        {
+            "Type": "Health",
+            "X": 350,
+            "Y": 536
+        },
+        {
+            "Type": "Energy",
+            "X": 950,
+            "Y": 336
+        },
+        {
+            "Type": "Page",
+            "X": 1600,
+            "Y": 376
+        },
+        {
+            "Type": "Coffee",
+            "X": 2300,
+            "Y": 396
+        },
+        {
+            "Type": "Page",
+            "X": 3000,
+            "Y": 356
+        },
+        {
+            "Type": "Shield",
+            "X": 3700,
+            "Y": 396
+        },
+        {
+            "Type": "Page",
+            "X": 4400,
+            "Y": 376
+        },
+        {
+            "Type": "Ink",
+            "X": 5100,
+            "Y": 396
+        },
+        {
+            "Type": "Page",
+            "X": 5800,
+            "Y": 436
+        },
+        {
+            "Type": "Health",
+            "X": 6050,
+            "Y": 536
+        }
+    ],
+    "Traps": [
+        {
+            "Type": "Spike",
+            "X": 1100,
+            "Y": 660,
+            "Width": 60,
+            "Height": 20
+        },
+        {
+            "Type": "Spike",
+            "X": 2500,
+            "Y": 660,
+            "Width": 80,
+            "Height": 20
+        },
+        {
+            "Type": "Spike",
+            "X": 3900,
+            "Y": 660,
+            "Width": 60,
+            "Height": 20
+        },
+        {
+            "Type": "Spike",
+            "X": 5300,
+            "Y": 660,
+            "Width": 80,
+            "Height": 20
+        }
+    ]
+}
